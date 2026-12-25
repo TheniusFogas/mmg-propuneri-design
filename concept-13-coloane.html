@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ro">
+<head><meta name="robots" content="noindex">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="MMG Security: proiectare, instalare și întreținere pentru supraveghere video, control acces, detecție incendiu, rețele, automatizări și smart home.">
+<title>Concept 13 · Coloane | MMG Security</title>
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@500;600;700&family=Libre+Franklin:wght@400..700&display=swap" rel="stylesheet">
+<style type="text/tailwindcss">
+@theme{--font-display:"Zilla Slab",serif;--font-sans:"Libre Franklin",sans-serif;--color-ink:#10242E;--color-sea:#0B6E99;--color-ice:#DCEBF2;--color-rule:#C8D3D8;}
+@layer base{html{scroll-behavior:smooth;scroll-padding:96px 0}h1,h2,h3{text-wrap:balance}button,summary,select{cursor:pointer}}
+
+@layer base{body{@apply bg-white text-ink font-sans text-[17px] leading-[1.6]}:focus-visible{outline:3px solid #0B6E99;outline-offset:3px;box-shadow:0 0 0 3px #fff}}
+@layer components{
+.shell{@apply mx-auto w-full max-w-[1500px] px-5 md:px-8}
+.h2{@apply font-display font-semibold text-[34px] md:text-[50px] leading-[1.08] tracking-[-0.01em]}
+.btn{@apply inline-flex items-center justify-center min-h-12 px-6 bg-sea text-white font-semibold hover:bg-ink}
+.col{position:relative;min-width:0;overflow:hidden;background:#fff;border-left:1px solid #C8D3D8;display:flex;flex-direction:column}
+.col h2 button{@apply w-full flex items-center justify-between gap-2 text-left px-5 min-h-18 font-display font-semibold text-[25px] leading-[1.1] hover:text-sea}
+.col h2 button:focus-visible{outline-offset:-4px}
+.pl{transition:transform .3s}.col.on .pl{transform:rotate(45deg)}
+.col.on h2 button{@apply bg-sea text-white}
+.col img{width:100%;object-fit:cover;min-height:0}
+.sv{@apply block py-3 border-t border-rule hover:text-sea}
+.sv strong{@apply block font-display font-semibold text-[23px] leading-[1.15]}.sv span{@apply block text-base mt-1}
+.in{@apply w-full min-h-12 mt-1.5 px-3 bg-white border border-ink text-[17px]}
+}
+.cols{--k:0}
+@media(min-width:1024px){.steps{--k:1}
+.cols{display:flex;height:max(100vh,720px);max-height:1000px}.brand{flex:0 0 25%}
+.col{flex:1 1 0;transition:flex-grow .5s cubic-bezier(.2,.7,.2,1)}.col.on{flex-grow:2.7}
+.col h2{order:2}.col img{flex:1 1 0}.pan{order:3;display:none}.col.on .pan{display:block}.inner{padding:4px 20px 16px;min-width:380px;display:grid;grid-template-columns:1fr 1fr;column-gap:24px}.sv{height:100%}}
+@media(max-width:1023px){.steps{--k:0}.col{border-left:0;border-top:1px solid #C8D3D8}.col img{height:0;transition:height .35s}.col.on img{height:210px}.pan{display:none;padding:4px 20px 18px}.col.on .pan{display:block}}
+
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+
+<main>
+<section id="sus" class="cols">
+  <header class="brand p-5 md:p-8 flex flex-col">
+    <a href="#sus" class="flex items-center gap-3 font-semibold text-lg"><img src="assets/mmg-logo.png" alt="" width="52" height="52" class="size-13 object-contain">MMG Security</a>
+    <h1 class="font-display font-semibold text-[40px] lg:text-[clamp(36px,3.3vw,52px)] leading-[1.08] tracking-[-0.01em] mt-8">O singură echipă pentru toată clădirea</h1>
+    <p class="mt-4 max-w-[42ch]">Proiectăm, instalăm și întreținem sisteme de securitate, rețele și automatizări. Deschide o coloană.</p>
+    <a href="#contact" class="btn self-start mt-6">Programează o vizită</a>
+    <nav aria-label="Principală" class="mt-8 lg:mt-auto grid grid-cols-2 lg:grid-cols-1 font-medium"><a href="#pasi" class="py-2 hover:text-sea hover:underline underline-offset-4">Cum lucrăm</a><a href="#acte" class="py-2 hover:text-sea hover:underline underline-offset-4">Autorizații</a><a href="#sicap" class="py-2 hover:text-sea hover:underline underline-offset-4">Achiziții publice</a><a href="#blog" class="py-2 hover:text-sea hover:underline underline-offset-4">Blog</a></nav>
+  </header>
+  <section class="col on"><h2><button type="button" aria-expanded="true" aria-controls="p0"><span>Protecție</span><svg class="pl size-6 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14" /> <path d="M12 5v14" /></svg></button></h2><img src="assets/frontpage/col-protectie.jpg" alt="Cameră dome montată pe perete" style="object-position:60% 60%"><div id="p0" class="pan"><ul class="inner"><li><a href="#contact" data-serv="video" class="sv"><strong>Supraveghere video</strong><span>Camere amplasate după ce vrei să vezi: intrarea, casa de marcat, curtea sau parcarea.</span></a></li><li><a href="#contact" data-serv="acces" class="sv"><strong>Control acces</strong><span>Decizi cine intră, pe ce ușă și la ce oră, cu un card, un cod sau telefonul.</span></a></li><li><a href="#contact" data-serv="incendiu" class="sv"><strong>Detecție incendiu</strong><span>Detectoare, centrală și avertizare, dimensionate după clădire și cerințele ei.</span></a></li><li><a href="#contact" data-serv="efractie" class="sv"><strong>Sisteme antiefracție</strong><span>Senzori pe uși, geamuri și în interior, legați la o centrală de alarmă.</span></a></li></ul></div></section><section class="col"><h2><button type="button" aria-expanded="false" aria-controls="p1"><span>Rețele</span><svg class="pl size-6 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14" /> <path d="M12 5v14" /></svg></button></h2><img src="assets/frontpage/col-retele.jpg" alt="Culoar cu dulapuri de rețea" style="object-position:50% 50%"><div id="p1" class="pan"><ul class="inner"><li><a href="#contact" data-serv="date" class="sv"><strong>Rețele voce-date</strong><span>Cablare structurată pentru internet, telefonie și toate echipamentele din clădire.</span></a></li><li><a href="#contact" data-serv="fibra" class="sv"><strong>Rețele de fibră optică</strong><span>Legături rapide între clădiri, etaje sau echipamente aflate la distanță.</span></a></li></ul></div></section><section class="col"><h2><button type="button" aria-expanded="false" aria-controls="p2"><span>Lumină și confort</span><svg class="pl size-6 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14" /> <path d="M12 5v14" /></svg></button></h2><img src="assets/frontpage/col-confort.jpg" alt="Vilă cu lumini aprinse, noaptea" style="object-position:45% 50%"><div id="p2" class="pan"><ul class="inner"><li><a href="#contact" data-serv="lumina" class="sv"><strong>Iluminat ambiental</strong><span>Lumină gândită împreună cu arhitectura și cu felul în care folosești spațiul.</span></a></li><li><a href="#contact" data-serv="auto" class="sv"><strong>Automatizări</strong><span>Porți, încălzire, jaluzele și lumini care pornesc singure, când trebuie.</span></a></li><li><a href="#contact" data-serv="smart" class="sv"><strong>Smart home</strong><span>Funcțiile casei, adunate într-un singur loc de comandă.</span></a></li></ul></div></section><section class="col"><h2><button type="button" aria-expanded="false" aria-controls="p3"><span>Proiecte speciale</span><svg class="pl size-6 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14" /> <path d="M12 5v14" /></svg></button></h2><img src="assets/frontpage/col-proiect.jpg" alt="Plan de casă, bormașină și ruletă" style="object-position:50% 50%"><div id="p3" class="pan"><ul class="inner"><li><a href="#contact" data-serv="custom" class="sv"><strong>Sisteme personalizate</strong><span>Soluții construite pentru cerințe care nu încap într-un pachet standard.</span></a></li><li><a href="#contact" data-serv="consult" class="sv"><strong>Consultanță tehnică</strong><span>Clarificăm ce îți trebuie înainte să cumperi echipamente.</span></a></li></ul></div></section>
+</section>
+<section id="pasi" class="bg-ice"><div class="shell py-16 md:py-24"><h2 class="h2">Cum lucrăm</h2>
+  <ol class="steps mt-10 grid md:grid-cols-4 md:divide-x max-md:divide-y divide-ink/30 md:min-h-64"><li class="px-0 md:px-6 md:first:pl-0 py-5 md:py-0" style="padding-top:calc(var(--k)*0px)"><h3 class="font-display font-semibold text-[29px] leading-[1.12]">Vizită</h3><p class="mt-2">Vedem clădirea și ascultăm ce te preocupă.</p></li><li class="px-0 md:px-6 md:first:pl-0 py-5 md:py-0" style="padding-top:calc(var(--k)*44px)"><h3 class="font-display font-semibold text-[29px] leading-[1.12]">Proiect</h3><p class="mt-2">Alegem sistemele, desenăm traseele și primești oferta.</p></li><li class="px-0 md:px-6 md:first:pl-0 py-5 md:py-0" style="padding-top:calc(var(--k)*88px)"><h3 class="font-display font-semibold text-[29px] leading-[1.12]">Instalare</h3><p class="mt-2">Montăm, configurăm și testăm împreună cu tine.</p></li><li class="px-0 md:px-6 md:first:pl-0 py-5 md:py-0" style="padding-top:calc(var(--k)*132px)"><h3 class="font-display font-semibold text-[29px] leading-[1.12]">Întreținere</h3><p class="mt-2">Verificăm periodic și intervenim la nevoie.</p></li></ol></div></section>
+<section id="acte" class="grid lg:grid-cols-[5fr_7fr]"><img src="assets/frontpage/tehnician.jpg" alt="Tehnician cu cască albă în fața unor tablouri electrice" loading="lazy" width="1500" height="998" class="w-full h-72 lg:h-full object-cover">
+  <div class="p-5 md:p-12 lg:p-16 py-14"><h2 class="h2">Autorizații</h2>
+  <dl class="mt-8 grid gap-8"><div class="border-t border-ink pt-5"><dt class="font-display font-semibold text-[29px] leading-[1.12]">IGPR</dt><dd class="mt-2 max-w-[58ch]">Licență de funcționare IGPR pentru proiectarea, instalarea și întreținerea sistemelor de alarmare împotriva efracției.<br><strong>Număr și dată: de completat</strong></dd></div>
+  <div class="border-t border-ink pt-5"><dt class="font-display font-semibold text-[29px] leading-[1.12]">CNSIPC, în subordinea IGSU</dt><dd class="mt-2 max-w-[58ch]">Autorizație CNSIPC (IGSU) pentru instalarea și întreținerea sistemelor de semnalizare, alarmare și alertare în caz de incendiu.<br><strong>Număr și dată: de completat</strong></dd></div></dl></div></section>
+<section id="sicap" class="grid lg:grid-cols-[7fr_5fr] bg-ink text-white"><div class="p-5 md:p-12 lg:p-16 py-14 lg:py-24 self-center lg:justify-self-end w-full max-w-[860px]"><h2 class="h2">Pentru instituții, prin SICAP</h2><p class="mt-4 text-lg max-w-[52ch]">Trimite cererea de ofertă sau caietul de sarcini. Verificăm cerințele tehnice și îți spunem ce putem acoperi.</p><a href="#contact" data-tip="Instituție publică" class="btn mt-7 bg-white text-ink hover:bg-ice hover:text-ink">Trimite documentația</a></div>
+  <img src="assets/frontpage/cladire-birouri.jpg" alt="Fațadă de sticlă a unei clădiri de birouri" loading="lazy" width="1500" height="1000" class="w-full h-72 lg:h-[460px] object-cover max-lg:order-first"></section>
+<section id="blog" class="shell py-16 md:py-24"><h2 class="h2">Blog</h2>
+  <ul class="mt-8 grid md:grid-cols-5 md:divide-x max-md:divide-y divide-rule"><li><a href="#blog" class="flex flex-col gap-3 h-full py-4 md:py-0 md:px-5 md:min-h-52 hover:text-sea"><span class="font-display font-semibold text-[25px] leading-[1.14]">Câte camere îți trebuie, de fapt?</span><span class="text-base md:mt-auto">Supraveghere video</span></a></li><li><a href="#blog" class="flex flex-col gap-3 h-full py-4 md:py-0 md:px-5 md:min-h-52 hover:text-sea"><span class="font-display font-semibold text-[25px] leading-[1.14]">Ce verifici înainte să alegi un sistem de detecție</span><span class="text-base md:mt-auto">Detecție incendiu</span></a></li><li><a href="#blog" class="flex flex-col gap-3 h-full py-4 md:py-0 md:px-5 md:min-h-52 hover:text-sea"><span class="font-display font-semibold text-[25px] leading-[1.14]">Cupru sau fibră: cum alegi pentru clădirea ta</span><span class="text-base md:mt-auto">Fibră optică</span></a></li><li><a href="#blog" class="flex flex-col gap-3 h-full py-4 md:py-0 md:px-5 md:min-h-52 hover:text-sea"><span class="font-display font-semibold text-[25px] leading-[1.14]">Card, cod sau telefon la ușa biroului</span><span class="text-base md:mt-auto">Control acces</span></a></li><li><a href="#blog" class="flex flex-col gap-3 h-full py-4 md:py-0 md:px-5 md:min-h-52 hover:text-sea"><span class="font-display font-semibold text-[25px] leading-[1.14]">Ce merită automatizat într-o casă și ce nu</span><span class="text-base md:mt-auto">Smart home</span></a></li></ul></section>
+<section id="contact" class="bg-ice"><form class="shell py-16 md:py-24 grid gap-6 lg:grid-cols-[4fr_8fr]"><h2 class="h2">Spune-ne ce clădire ai</h2>
+  <div class="grid gap-5 sm:grid-cols-2"><label class="font-semibold">Serviciu<select id="serviciu" class="in"><option value="video">Supraveghere video</option><option value="acces">Control acces</option><option value="incendiu">Detecție incendiu</option><option value="efractie">Sisteme antiefracție</option><option value="date">Rețele voce-date</option><option value="fibra">Rețele de fibră optică</option><option value="lumina">Iluminat ambiental</option><option value="auto">Automatizări</option><option value="smart">Smart home</option><option value="custom">Sisteme personalizate</option><option value="consult">Consultanță tehnică</option></select></label><label class="font-semibold">Pentru cine<select id="tip" class="in"><option>Locuință</option><option>Firmă</option><option>Instituție publică</option></select></label>
+  <label class="font-semibold">Nume<input class="in" autocomplete="name" required></label><label class="font-semibold">Telefon sau email<input class="in" required></label><div class="sm:col-span-2"><button class="btn">Programează o vizită</button><p role="status" class="mt-3"></p></div></div></form></section>
+</main>
+<footer class="shell py-8 flex flex-wrap justify-between gap-4 text-base"><span>© 2026 MMG Security</span><span class="flex gap-6"><a href="#acte">Autorizații</a><a href="#sicap">SICAP</a><a href="#contact">Contact</a></span></footer>
+
+<script>
+const K=[...document.querySelectorAll('.col')];K.forEach(c=>c.querySelector('button').addEventListener('click',()=>{const was=c.classList.contains('on')&&innerWidth<1024;K.forEach(x=>{const o=x===c&&!was;x.classList.toggle('on',o);x.querySelector('button').setAttribute('aria-expanded',o)})}));
+document.querySelectorAll('[data-tip]').forEach(a=>a.addEventListener('click',()=>tip.value=a.dataset.tip));
+document.querySelectorAll('form').forEach(f=>f.addEventListener('submit',e=>{e.preventDefault();const r=f.querySelector('[role=status]');if(r)r.textContent='Aceasta este o machetă: solicitarea nu a fost trimisă.'}));
+document.addEventListener('click',e=>{const a=e.target.closest('[data-serv]');const s=document.getElementById('serviciu');if(a&&s)s.value=a.dataset.serv});
+</script>
+</body>
+</html>
